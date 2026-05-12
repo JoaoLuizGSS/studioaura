@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Aura | Luxo com Alma</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-surface text-on-surface">
+    <!-- Navigation -->
+    <header class="fixed-nav">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">STUDIO AURA</a>
+            <nav class="desktop-nav">
+                <a href="#portfolio">Portfólio</a>
+                <a href="#processo">Processo</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Abrir Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <nav class="mobile-nav">
+            <a href="#portfolio">Portfólio</a>
+            <a href="#processo">Processo</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-video-container">
+                <video autoplay muted loop playsinline class="hero-video">
+                    <source src="assets/interior-dark-video.mp4" type="video/mp4">
+                </video>
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-content">
+                <h1 class="headline-xl animate-up">Arquitetura de <br><span class="italic">Interiores Exclusiva</span></h1>
+                <p class="body-lg animate-up delay-1">Luxo com alma e sofisticação para espaços que contam histórias.</p>
+                <div class="hero-actions animate-up delay-2">
+                    <a href="#contato" class="btn btn-primary">Agendar Consultoria</a>
+                    <a href="#portfolio" class="btn btn-ghost">Ver Projetos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Build Sequence Section -->
+        <section class="build-sequence" id="processo">
+            <div class="bs-sticky">
+                <div class="bs-video-container">
+                    <video muted playsinline preload="auto" class="bs-video">
+                        <source src="assets/video-camadas.mp4" type="video/mp4">
+                    </video>
+                    <div class="bs-overlay"></div>
+                </div>
+
+                <div class="container bs-content-wrapper">
+                    <div class="bs-text-block bs-text-1">
+                        <label class="label-lg">FASE 01</label>
+                        <h2 class="headline-lg">Concepção <br><span class="italic">Espacial</span></h2>
+                        <p class="body-md">Iniciamos com o estudo volumétrico e a definição dos eixos de circulação, onde a luz natural dita as primeiras formas.</p>
+                    </div>
+
+                    <div class="bs-text-block bs-text-2">
+                        <label class="label-lg">FASE 02</label>
+                        <h2 class="headline-lg">Curadoria de <br><span class="italic">Materialidade</span></h2>
+                        <p class="body-md">A seleção rigorosa de pedras naturais, madeiras nobres e metais escovados traz a substância tátil ao projeto.</p>
+                    </div>
+
+                    <div class="bs-text-block bs-text-3">
+                        <label class="label-lg">FASE 03</label>
+                        <h2 class="headline-lg">Refino e <br><span class="italic">Atmosfera</span></h2>
+                        <p class="body-md">A iluminação cênica e o mobiliário autoral finalizam a composição, criando uma experiência sensorial completa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio section-spacing" id="portfolio">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="headline-lg">Portfólio <span class="italic">Selecionado</span></h2>
+                    <p class="body-md">Uma galeria de projetos que definem o luxo contemporâneo.</p>
+                </div>
+                
+                <div class="bento-grid">
+                    <!-- 7 images portfolio -->
+                    <div class="bento-item tall reveal">
+                        <img src="assets/projeto-sala.png" alt="Projeto Sala de Estar">
+                        <div class="item-overlay">
+                            <span class="label-lg">RESIDENCIAL</span>
+                            <h3 class="headline-sm">Lumière Residence</h3>
+                        </div>
+                    </div>
+                    <div class="bento-item reveal">
+                        <img src="assets/projeto-cozinha.png" alt="Cozinha Gourmet">
+                        <div class="item-overlay">
+                            <span class="label-lg">GOURMET</span>
+                            <h3 class="headline-sm">Minimalist Kitchen</h3>
+                        </div>
+                    </div>
+                    <div class="bento-item reveal">
+                        <img src="assets/projeto-banheiro.png" alt="Banheiro de Luxo">
+                        <div class="item-overlay">
+                            <span class="label-lg">WELLNESS</span>
+                            <h3 class="headline-sm">Stone Spa</h3>
+                        </div>
+                    </div>
+                    <div class="bento-item wide reveal">
+                        <img src="assets/projeto-biblioteca.png" alt="Biblioteca Particular">
+                        <div class="item-overlay">
+                            <span class="label-lg">INTELECTUAL</span>
+                            <h3 class="headline-sm">Heritage Library</h3>
+                        </div>
+                    </div>
+                    <div class="bento-item reveal">
+                        <img src="assets/projeto-quarto.png" alt="Suíte Master">
+                        <div class="item-overlay">
+                            <span class="label-lg">RETIRO</span>
+                            <h3 class="headline-sm">Velvet Suite</h3>
+                        </div>
+                    </div>
+                    <div class="bento-item reveal">
+                        <img src="assets/projeto-sala-2.png" alt="Living Integrado">
+                        <div class="item-overlay">
+                            <span class="label-lg">SOCIAL</span>
+                            <h3 class="headline-sm">Aura Living</h3>
+                        </div>
+                    </div>
+                    <div class="bento-item reveal">
+                        <img src="assets/projeto-terracota.png" alt="Projeto Terracota">
+                        <div class="item-overlay">
+                            <span class="label-lg">CONCEITO</span>
+                            <h3 class="headline-sm">Terra Project</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section-spacing" id="sobre">
+            <div class="container grid-split reverse">
+                <div class="about-text">
+                    <label class="label-lg">A MENTE POR TRÁS</label>
+                    <h2 class="headline-lg">Marina <br>Vasconcelos</h2>
+                    <p class="body-md">Com mais de uma década de experiência no mercado premium, Marina Vasconcelos fundou o Studio Aura para elevar o design de interiores ao status de arte habitável.</p>
+                    <p class="body-md">Sua filosofia é baseada no "luxo com alma" — onde cada escolha de material e iluminação serve a um propósito maior: o bem-estar e a expressão da identidade do cliente.</p>
+                </div>
+                <div class="about-image reveal">
+                    <!-- Usando uma das imagens do portfolio como placeholder para a Marina ou uma cena de trabalho -->
+                    <img src="assets/projeto-biblioteca.png" alt="Marina Vasconcelos">
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section-spacing">
+            <div class="container">
+                <div class="testimonial-card reveal">
+                    <p class="headline-md italic">"O Studio Aura não apenas projetou nossa casa, eles traduziram nossos sonhos em formas, luzes e texturas que nunca imaginamos possíveis."</p>
+                    <cite class="label-lg">— HELENA & RICARDO MENEZES</cite>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-spacing" id="contato">
+            <div class="container contact-grid">
+                <div class="contact-header">
+                    <h2 class="headline-lg">Vamos criar algo <br><span class="italic">Extraordinário?</span></h2>
+                    <p class="body-md">Agende uma consultoria exclusiva e inicie sua jornada para um espaço sem precedentes.</p>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Nome Completo</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">E-mail</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" required placeholder=" "></textarea>
+                        <label for="message">Fale sobre seu projeto</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-full">Enviar Proposta</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">STUDIO AURA</a>
+                <p class="body-sm">Design de Interiores de Alto Padrão</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <span class="label-lg">EXPLORAR</span>
+                    <a href="#portfolio">Portfólio</a>
+                    <a href="#processo">Processo</a>
+                    <a href="#sobre">Sobre</a>
+                </div>
+                <div class="link-group">
+                    <span class="label-lg">CONTATO</span>
+                    <p class="body-sm">contato@studioaura.com.br</p>
+                    <p class="body-sm">+55 11 99999-9999</p>
+                </div>
+                <div class="link-group">
+                    <span class="label-lg">SOCIAL</span>
+                    <a href="#">Instagram</a>
+                    <a href="#">Pinterest</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p class="label-lg">© 2026 STUDIO AURA. TODOS OS DIREITOS RESERVADOS.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/5511999999999" class="whatsapp-btn" target="_blank" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.438 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
